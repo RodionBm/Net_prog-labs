@@ -1,0 +1,5 @@
+java/out/
+csharp/bin/
+csharp/obj/
+csharp/out/
+*.log
